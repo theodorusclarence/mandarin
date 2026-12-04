@@ -6258,6 +6258,11 @@
         "zh": "该如何爱护我们的地球？",
         "pinyin": "Gāi rúhé àihù wǒmen de dìqiú?",
         "en": "How should we take care of our Earth?"
+      },
+      {
+        "zh": "她从小就爱护小动物。",
+        "pinyin": "Tā cóngxiǎo jiù àihù xiǎo dòngwù.",
+        "en": "She has cherished small animals since she was little."
       }
     ],
     "lesson": "Slides_20261125",
@@ -6610,5 +6615,393 @@
     "meaning": "v. to take turns",
     "lesson": "Slides_20261125",
     "source": "slides"
+  },
+  {
+    "hanzi": "脑袋",
+    "pinyin": "nǎodai",
+    "meaning": "n. head; brains",
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "肩膀",
+    "pinyin": "jiānbǎng",
+    "meaning": "n. shoulder",
+    "usage": [
+      {
+        "zh": "男人的头靠在女人的肩膀上，睡着了。",
+        "pinyin": "Nánrén de tóu kào zài nǚrén de jiānbǎng shang, shuìzháo le.",
+        "en": "The man's head was leaning on the woman's shoulder; he fell asleep."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "肚子",
+    "pinyin": "dǔzi",
+    "meaning": "n. belly; abdomen",
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "手肘",
+    "pinyin": "shǒuzhǒu",
+    "meaning": "n. elbow",
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "膝盖",
+    "pinyin": "xīgài",
+    "meaning": "n. knee",
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "手指",
+    "pinyin": "shǒuzhǐ",
+    "meaning": "n. finger",
+    "usage": [
+      {
+        "zh": "她伸出手指放在嘴边，做了一个“小声点”的动作。",
+        "pinyin": "Tā shēn chū shǒuzhǐ fàng zài zuǐ biān, zuò le yī gè \"xiǎo shēng diǎn\" de dòngzuò.",
+        "en": "She put a finger to her lips, gesturing to keep quiet."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "脚趾",
+    "pinyin": "jiǎozhǐ",
+    "meaning": "n. toe",
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "靠",
+    "pinyin": "kào",
+    "meaning": "v. to lean against; to rely on; to be near",
+    "usage": [
+      {
+        "zh": "男人的头靠在女人的肩膀上，睡着了。",
+        "pinyin": "Nánrén de tóu kào zài nǚrén de jiānbǎng shang, shuìzháo le.",
+        "en": "The man's head was leaning on the woman's shoulder; he fell asleep."
+      },
+      {
+        "zh": "没有一个人可以完全不靠别人而生活。",
+        "pinyin": "Méiyǒu yī gè rén kěyǐ wánquán bù kào biérén ér shēnghuó.",
+        "en": "No one can live completely without relying on others."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "喊",
+    "pinyin": "hǎn",
+    "meaning": "v. to shout; to call",
+    "usage": [
+      {
+        "zh": "他突然喊了我一声，吓我一跳。",
+        "pinyin": "Tā tūrán hǎn le wǒ yī shēng, xià le wǒ yī tiào.",
+        "en": "He suddenly shouted my name and gave me a start."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "伸",
+    "pinyin": "shēn",
+    "meaning": "v. to stretch; to extend",
+    "usage": [
+      {
+        "zh": "她伸出手指放在嘴边，做了一个“小声点”的动作。",
+        "pinyin": "Tā shēn chū shǒuzhǐ fàng zài zuǐ biān, zuò le yī gè \"xiǎo shēng diǎn\" de dòngzuò.",
+        "en": "She stretched out a finger to her lips, gesturing to keep quiet."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "递",
+    "pinyin": "dì",
+    "meaning": "v. to hand over; to pass",
+    "usage": [
+      {
+        "zh": "请帮我把这本书递给马克，谢谢。",
+        "pinyin": "Qǐng bāng wǒ bǎ zhè běn shū dì gěi Mǎkè, xièxie.",
+        "en": "Please pass this book to Mark for me, thanks."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "催",
+    "pinyin": "cuī",
+    "meaning": "v. to urge; to hurry",
+    "usage": [
+      {
+        "zh": "别催了，他们已经在路上了。",
+        "pinyin": "Bié cuī le, tāmen yǐjīng zài lù shang le.",
+        "en": "Stop urging — they're already on their way."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "叮",
+    "pinyin": "dīng",
+    "meaning": "v. to bite; to sting (e.g. insects)",
+    "usage": [
+      {
+        "zh": "昨晚我被蚊子叮醒了。",
+        "pinyin": "Zuówǎn wǒ bèi wénzi dīng xǐng le.",
+        "en": "Last night a mosquito bite woke me up."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "项",
+    "pinyin": "xiàng",
+    "meaning": "m. item (in a list); classifier for itemized things",
+    "usage": [
+      {
+        "zh": "关于这段对话，下面哪项是正确的？",
+        "pinyin": "Guānyú zhè duàn duìhuà, xiàmiàn nǎ xiàng shì zhèngquè de?",
+        "en": "Regarding this dialogue, which item below is correct?"
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "等待",
+    "pinyin": "děngdài",
+    "meaning": "v. to wait",
+    "usage": [
+      {
+        "zh": "请大家耐心地等待一会儿，不要催他。",
+        "pinyin": "Qǐng dàjiā nàixīn de děngdài yīhuìr, bùyào cuī tā.",
+        "en": "Please wait patiently for a while — don't rush him."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "居然",
+    "pinyin": "jūrán",
+    "meaning": "adv. unexpectedly; surprisingly (≈竟然)",
+    "usage": [
+      {
+        "zh": "这么简单的问题，你居然也不会做？",
+        "pinyin": "Zhème jiǎndān de wèntí, nǐ jūrán yě bú huì zuò?",
+        "en": "Such a simple question — you actually can't do it?"
+      },
+      {
+        "zh": "她为了不影响丈夫睡觉，居然放弃了这次机会！",
+        "pinyin": "Tā wèile bù yǐngxiǎng zhàngfu shuìjiào, jūrán fàngqì le zhè cì jīhuì!",
+        "en": "So as not to disturb her husband's sleep, she actually gave up this chance!"
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "蚊子",
+    "pinyin": "wénzi",
+    "meaning": "n. mosquito",
+    "usage": [
+      {
+        "zh": "昨晚我被蚊子叮醒了。",
+        "pinyin": "Zuówǎn wǒ bèi wénzi dīng xǐng le.",
+        "en": "Last night a mosquito bite woke me up."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "半夜",
+    "pinyin": "bànyè",
+    "meaning": "n. midnight; middle of the night",
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "老婆",
+    "pinyin": "lǎopo",
+    "meaning": "n. wife (informal)",
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "叙述",
+    "pinyin": "xùshù",
+    "meaning": "v. to narrate; to relate",
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "邻居家",
+    "pinyin": "línjū jiā",
+    "meaning": "n. neighbor's home",
+    "usage": [
+      {
+        "zh": "每天早上邻居家的音乐太吵了，我没法睡懒觉。",
+        "pinyin": "Měitiān zǎoshang línjū jiā de yīnyuè tài chǎo le, wǒ méi fǎ shuì lǎnjiào.",
+        "en": "Every morning the neighbors' music is so loud I can't sleep in."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "睡懒觉",
+    "pinyin": "shuì lǎnjiào",
+    "meaning": "v. to sleep in; to get up late",
+    "usage": [
+      {
+        "zh": "每天早上邻居家的音乐太吵了，我没法睡懒觉。",
+        "pinyin": "Měitiān zǎoshang línjū jiā de yīnyuè tài chǎo le, wǒ méi fǎ shuì lǎnjiào.",
+        "en": "Every morning the neighbors' music is so loud I can't sleep in."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "slides"
+  },
+  {
+    "hanzi": "离婚率",
+    "pinyin": "líhūn lǜ",
+    "meaning": "n. divorce rate",
+    "lesson": "Slides_20261204",
+    "source": "chat"
+  },
+  {
+    "hanzi": "点头",
+    "pinyin": "diǎntóu",
+    "meaning": "v. to nod",
+    "usage": [
+      {
+        "zh": "看到他对女儿这么好，父亲暗暗点头。",
+        "pinyin": "Kàndào tā duì nǚ'ér zhème hǎo, fùqīn àn'àn diǎntóu.",
+        "en": "Seeing how good he was to his daughter, the father nodded to himself approvingly."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "chat"
+  },
+  {
+    "hanzi": "脖子",
+    "pinyin": "bózi",
+    "meaning": "n. neck",
+    "lesson": "Slides_20261204",
+    "source": "chat"
+  },
+  {
+    "hanzi": "指纹",
+    "pinyin": "zhǐwén",
+    "meaning": "n. fingerprint",
+    "lesson": "Slides_20261204",
+    "source": "chat"
+  },
+  {
+    "hanzi": "伸手",
+    "pinyin": "shēnshǒu",
+    "meaning": "v. to stretch out one's hand",
+    "lesson": "Slides_20261204",
+    "source": "chat"
+  },
+  {
+    "hanzi": "依靠",
+    "pinyin": "yīkào",
+    "meaning": "v. to rely on; to depend on",
+    "usage": [
+      {
+        "zh": "没有一个人可以完全不靠别人而生活。",
+        "pinyin": "Méiyǒu yī gè rén kěyǐ wánquán bù kào biérén ér shēnghuó.",
+        "en": "No one can live completely without relying on others."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "chat"
+  },
+  {
+    "hanzi": "接近",
+    "pinyin": "jiējìn",
+    "meaning": "v. to be close to; to approach",
+    "usage": [
+      {
+        "zh": "以后我想买一个靠海的房子，这样我每天都能听到大海的声音。",
+        "pinyin": "Yǐhòu wǒ xiǎng mǎi yī gè kào hǎi de fángzi, zhèyàng wǒ měitiān dōu néng tīngdào dàhǎi de shēngyīn.",
+        "en": "Later I want to buy a house near the sea so I can hear the ocean every day."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "chat"
+  },
+  {
+    "hanzi": "靠过道",
+    "pinyin": "kào guòdào",
+    "meaning": "expr. aisle seat (next to the aisle; vs 靠窗 by the window)",
+    "lesson": "Slides_20261204",
+    "source": "chat"
+  },
+  {
+    "hanzi": "同屋",
+    "pinyin": "tóngwū",
+    "meaning": "n. roommate; person sharing a room",
+    "usage": [
+      {
+        "zh": "你跟你的同屋吵过架吗？",
+        "pinyin": "Nǐ gēn nǐ de tóngwū chǎoguò jià ma?",
+        "en": "Have you ever quarreled with your roommate?"
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "chat"
+  },
+  {
+    "hanzi": "项目",
+    "pinyin": "xiàngmù",
+    "meaning": "n. project; item",
+    "lesson": "Slides_20261204",
+    "source": "chat"
+  },
+  {
+    "hanzi": "哪项",
+    "pinyin": "nǎ xiàng",
+    "meaning": "phrase which item (e.g. exam questions)",
+    "usage": [
+      {
+        "zh": "关于这段对话，下面哪项是正确的？",
+        "pinyin": "Guānyú zhè duàn duìhuà, xiàmiàn nǎ xiàng shì zhèngquè de?",
+        "en": "Regarding this dialogue, which item below is correct?"
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "chat"
+  },
+  {
+    "hanzi": "杂志",
+    "pinyin": "zázhì",
+    "meaning": "n. magazine",
+    "usage": [
+      {
+        "zh": "请把那本杂志递给我。",
+        "pinyin": "Qǐng bǎ nà běn zázhì dì gěi wǒ.",
+        "en": "Please pass me that magazine."
+      }
+    ],
+    "lesson": "Slides_20261204",
+    "source": "chat"
   }
 ]
