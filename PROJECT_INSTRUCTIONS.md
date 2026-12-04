@@ -31,6 +31,7 @@ Do NOT include:
 | **meaning** | English definition (part of speech + meaning) |
 | **usage** | 1–2 example sentences from the slides (if available). Each usage entry must include: the Chinese sentence (`zh`), the full pinyin romanisation (`pinyin`), and an English translation (`en`). |
 | **lesson** | The PDF filename (e.g. `Slides_20260408`) |
+| **source** | `slides` (default) or `chat` when the word came from a class chat log folded into that lesson |
 
 ---
 
@@ -42,7 +43,7 @@ Append new words to `/flashcards/vocabulary.json`. Do not duplicate words that a
 
 ### 2. Regenerate the flashcard app
 
-After updating `vocabulary.json`, regenerate `flashcards/index.html` — a single self-contained HTML flashcard app that:
+After updating `vocabulary.json`, run `python3 embed_vocab.py` to apply chat `source` tags and regenerate `flashcards/index.html` and `srs/index.html` — a single self-contained HTML flashcard app that:
 - Embeds all vocabulary data directly (no separate JSON file needed)
 - Shows one card at a time: **front = hanzi**, **back = pinyin + meaning + usage example**
 - Has simple flip, next, previous navigation

@@ -12,11 +12,12 @@ HSK 4 vocabulary flashcards, built up week by week from class slides.
 | `flashcards/index.html` | Self-contained flashcard app. Vocab is embedded, so it works offline. |
 | `flashcards/vocabulary.json` | Source of truth for all vocabulary. |
 | `srs/index.html` | Spaced-repetition review app with Again/Hard/Good/Easy grading. |
+| `embed_vocab.py` | Embeds `vocabulary.json` into both apps and tags chat-session words. |
 | `PROJECT_INSTRUCTIONS.md` | How new lessons get extracted and added. |
 
 ## Flashcards
 
-Filter by lesson using the pills at the top. Front of the card is the hanzi; reveal shows pinyin, meaning, and an example sentence taken from the slide the word appeared on. Example pinyin is hidden until you hover or tap it, so you can test yourself on the sentence first.
+Filter by lesson using the pills at the top. Use **Slides only** to hide words that came from class chat (not from the slide PDF). Front of the card is the hanzi; reveal shows pinyin, meaning, and an example sentence taken from the slide the word appeared on. Example pinyin is hidden until you hover or tap it, so you can test yourself on the sentence first.
 
 **Keyboard:** `Space` reveal / next · `O` toggle · `←` unreveal, then previous · `→` next · `S` shuffle
 
