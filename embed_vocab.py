@@ -79,6 +79,17 @@ CHAT_HANZI_BY_LESSON: dict[str, set[str]] = {
         "哪项",
         "杂志",
     },
+    # Slides_20261230 — HSK5 L2 留一串钥匙给父母-1 (成立/含有/古老 are slide-backed)
+    "Slides_20261230": {
+        "外婆",
+        "农场",
+        "省",
+        "镇",
+        "强调",
+        "评价",
+        "评论",
+        "增加",
+    },
 }
 
 
