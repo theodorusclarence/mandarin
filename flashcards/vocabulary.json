@@ -7255,5 +7255,389 @@
     ],
     "lesson": "Slides_20261223",
     "source": "slides"
+  },
+  {
+    "hanzi": "串",
+    "pinyin": "chuàn",
+    "meaning": "m. bunch; string (of)",
+    "usage": [
+      {
+        "zh": "我还留着一串老家的钥匙。",
+        "pinyin": "Wǒ hái liúzhe yī chuàn lǎojiā de yàoshi.",
+        "en": "I still keep a string of keys to my hometown."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "姥姥",
+    "pinyin": "lǎolao",
+    "meaning": "n. maternal grandmother; grandma",
+    "usage": [
+      {
+        "zh": "每年春节我都回农村看望姥姥。",
+        "pinyin": "Měi nián Chūnjié wǒ dōu huí nóngcūn kànwàng lǎolao.",
+        "en": "Every Spring Festival I go back to the countryside to visit Grandma."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "舅舅",
+    "pinyin": "jiùjiu",
+    "meaning": "n. uncle (mother's brother)",
+    "usage": [
+      {
+        "zh": "舅舅在县里的中学当老师。",
+        "pinyin": "Jiùjiu zài xiàn lǐ de zhōngxué dāng lǎoshī.",
+        "en": "My uncle teaches at the county middle school."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "姑姑",
+    "pinyin": "gūgu",
+    "meaning": "n. aunt (father's sister)",
+    "usage": [
+      {
+        "zh": "晚饭前，姑姑就一个人悄悄地走了。",
+        "pinyin": "Fànqián, gūgu jiù yī gè rén qiāoqiāo de zǒu le.",
+        "en": "Before dinner, my aunt left quietly on her own."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "农村",
+    "pinyin": "nóngcūn",
+    "meaning": "n. countryside; rural area",
+    "usage": [
+      {
+        "zh": "现在有很多人离开农村或小城市去大城市打工。",
+        "pinyin": "Xiànzài yǒu hěn duō rén líkāi nóngcūn huò xiǎo chéngshì qù dà chéngshì dǎgōng.",
+        "en": "Nowadays many people leave the countryside or small cities to work in big cities."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "屋子",
+    "pinyin": "wūzi",
+    "meaning": "n. house; room",
+    "usage": [
+      {
+        "zh": "很多年以来，父母很少离开那间屋子。",
+        "pinyin": "Hěn duō nián yǐlái, fùmǔ hěn shǎo líkāi nà jiān wūzi.",
+        "en": "For many years my parents rarely left that little house."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "一辈子",
+    "pinyin": "yíbèizi",
+    "meaning": "n. all one's life; lifetime",
+    "usage": [
+      {
+        "zh": "他们想在这间老屋里住一辈子。",
+        "pinyin": "Tāmen xiǎng zài zhè jiān lǎo wū lǐ zhù yíbèizi.",
+        "en": "They want to live in this old house for the rest of their lives."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "以来",
+    "pinyin": "yǐlái",
+    "meaning": "n. since (a point in the past); period from then until now",
+    "usage": [
+      {
+        "zh": "很多年以来，父母很少离开老屋。",
+        "pinyin": "Hěn duō nián yǐlái, fùmǔ hěn shǎo líkāi lǎo wū.",
+        "en": "For many years now, my parents have seldom left the old house."
+      },
+      {
+        "zh": "WTO成立以来，世界发生了巨大的变化。",
+        "pinyin": "WTO chénglì yǐlái, shìjiè fāshēng le jùdà de biànhuà.",
+        "en": "Since the WTO was founded, the world has undergone enormous changes."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "打工",
+    "pinyin": "dǎgōng",
+    "meaning": "v. to work for others; to take a temporary job (often away from home)",
+    "usage": [
+      {
+        "zh": "现在有很多人离开农村或小城市去大城市打工。",
+        "pinyin": "Xiànzài yǒu hěn duō rén líkāi nóngcūn huò xiǎo chéngshì qù dà chéngshì dǎgōng.",
+        "en": "Nowadays many people leave the countryside or small cities to work in big cities."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "挣",
+    "pinyin": "zhèng",
+    "meaning": "v. to earn (money)",
+    "usage": [
+      {
+        "zh": "夫妻俩在上海打工，挣了一些钱。",
+        "pinyin": "Fūqī liǎ zài Shànghǎi dǎgōng, zhèng le yīxiē qián.",
+        "en": "The couple worked in Shanghai and earned some money."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "县",
+    "pinyin": "xiàn",
+    "meaning": "n. county",
+    "usage": [
+      {
+        "zh": "这是我们县最古老的房子。",
+        "pinyin": "Zhè shì wǒmen xiàn zuì gǔlǎo de fángzi.",
+        "en": "This is the oldest house in our county."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "套",
+    "pinyin": "tào",
+    "meaning": "m. set; measure word for suites of rooms",
+    "usage": [
+      {
+        "zh": "他们在县里买了一套房子。",
+        "pinyin": "Tāmen zài xiàn lǐ mǎi le yī tào fángzi.",
+        "en": "They bought an apartment in the county town."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "不得了",
+    "pinyin": "bùdéliǎo",
+    "meaning": "adj. extremely; exceedingly",
+    "usage": [
+      {
+        "zh": "哥哥买了一套新房子，父母高兴得不得了。",
+        "pinyin": "Gēge mǎi le yī tào xīn fángzi, fùmǔ gāoxìng de bùdéliǎo.",
+        "en": "My older brother bought a new apartment, and our parents were thrilled."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "悄悄",
+    "pinyin": "qiāoqiāo",
+    "meaning": "adv. quietly; softly (often of a low voice)",
+    "usage": [
+      {
+        "zh": "父亲悄悄把我拉到一边说话。",
+        "pinyin": "Fùqīn qiāoqiāo bǎ wǒ lā dào yībiān shuōhuà.",
+        "en": "Father quietly pulled me aside to talk."
+      },
+      {
+        "zh": "孩子睡着了，爸爸在妈妈耳边悄悄说了几句话。",
+        "pinyin": "Háizi shuìzháo le, bàba zài māma ěrbiān qiāoqiāo shuō le jǐ jù huà.",
+        "en": "The child fell asleep, and Dad whispered a few words in Mom's ear."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "偷偷",
+    "pinyin": "tōutōu",
+    "meaning": "adv. secretly; without letting others know",
+    "usage": [
+      {
+        "zh": "他谁也没告诉，偷偷去旅行了。",
+        "pinyin": "Tā shéi yě méi gàosu, tōutōu qù lǚxíng le.",
+        "en": "Without telling anyone, he went traveling secretly."
+      },
+      {
+        "zh": "别人都不知道，她只是偷偷地把这件事告诉了我。",
+        "pinyin": "Biérén dōu bù zhīdào, tā zhǐshì tōutōu de bǎ zhè jiàn shì gàosu le wǒ.",
+        "en": "No one else knew — she only told me about it in secret."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "成立",
+    "pinyin": "chénglì",
+    "meaning": "v. to establish; to found",
+    "usage": [
+      {
+        "zh": "WTO成立以来，世界发生了巨大的变化。",
+        "pinyin": "WTO chénglì yǐlái, shìjiè fāshēng le jùdà de biànhuà.",
+        "en": "Since the WTO was founded, the world has undergone enormous changes."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "含有",
+    "pinyin": "hányǒu",
+    "meaning": "v. to contain; to include",
+    "usage": [
+      {
+        "zh": "一直以来，“00后”这个词都含有年轻的味道。",
+        "pinyin": "Yīzhí yǐlái, “00 hòu” zhège cí dōu hányǒu niánqīng de wèidào.",
+        "en": "All along, the term “post-00s” has carried a youthful flavor."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "古老",
+    "pinyin": "gǔlǎo",
+    "meaning": "adj. ancient; very old",
+    "usage": [
+      {
+        "zh": "这是我们县最古老的房子。",
+        "pinyin": "Zhè shì wǒmen xiàn zuì gǔlǎo de fángzi.",
+        "en": "This is the oldest house in our county."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "slides"
+  },
+  {
+    "hanzi": "外婆",
+    "pinyin": "wàipó",
+    "meaning": "n. maternal grandmother",
+    "usage": [
+      {
+        "zh": "小时候我常常住在外婆家。",
+        "pinyin": "Xiǎoshíhou wǒ chángcháng zhù zài wàipó jiā.",
+        "en": "When I was little I often stayed at my grandmother's house."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "chat"
+  },
+  {
+    "hanzi": "农场",
+    "pinyin": "nóngchǎng",
+    "meaning": "n. farm",
+    "usage": [
+      {
+        "zh": "舅舅在农场养了很多鸡。",
+        "pinyin": "Jiùjiu zài nóngchǎng yǎng le hěn duō jī.",
+        "en": "My uncle raises a lot of chickens on the farm."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "chat"
+  },
+  {
+    "hanzi": "省",
+    "pinyin": "shěng",
+    "meaning": "n. province; v. to save (money, effort, etc.)",
+    "usage": [
+      {
+        "zh": "他们在县里买了房，省了不少钱。",
+        "pinyin": "Tāmen zài xiàn lǐ mǎi le fáng, shěng le bù shǎo qián.",
+        "en": "Buying a place in the county town, they saved quite a bit of money."
+      },
+      {
+        "zh": "我出生在江苏省的一个小镇上。",
+        "pinyin": "Wǒ chūshēng zài Jiāngsū shěng de yīgè xiǎo zhèn shang.",
+        "en": "I was born in a small town in Jiangsu Province."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "chat"
+  },
+  {
+    "hanzi": "镇",
+    "pinyin": "zhèn",
+    "meaning": "n. town",
+    "usage": [
+      {
+        "zh": "我出生在江苏省的一个小镇上。",
+        "pinyin": "Wǒ chūshēng zài Jiāngsū shěng de yīgè xiǎo zhèn shang.",
+        "en": "I was born in a small town in Jiangsu Province."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "chat"
+  },
+  {
+    "hanzi": "强调",
+    "pinyin": "qiángdiào",
+    "meaning": "v. to emphasize; to stress",
+    "usage": [
+      {
+        "zh": "老师强调，悄悄说话时不要影响别人。",
+        "pinyin": "Lǎoshī qiángdiào, qiāoqiāo shuōhuà shí bùyào yǐngxiǎng biérén.",
+        "en": "The teacher stressed that when you speak softly you shouldn't disturb others."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "chat"
+  },
+  {
+    "hanzi": "评价",
+    "pinyin": "píngjià",
+    "meaning": "v. to evaluate; n. evaluation",
+    "usage": [
+      {
+        "zh": "你怎么评价这对夫妻的感情？",
+        "pinyin": "Nǐ zěnme píngjià zhè duì fūqī de gǎnqíng?",
+        "en": "How would you evaluate this couple's relationship?"
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "chat"
+  },
+  {
+    "hanzi": "评论",
+    "pinyin": "pínglùn",
+    "meaning": "v. to comment; n. comment",
+    "usage": [
+      {
+        "zh": "不少网友评论了这对夫妻的故事。",
+        "pinyin": "Bùshǎo wǎngyǒu pínglùn le zhè duì fūqī de gùshi.",
+        "en": "Quite a few netizens commented on this couple's story."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "chat"
+  },
+  {
+    "hanzi": "增加",
+    "pinyin": "zēngjiā",
+    "meaning": "v. to increase; to add",
+    "usage": [
+      {
+        "zh": "打工挣了钱以后，家里的收入增加了。",
+        "pinyin": "Dǎgōng zhèng le qián yǐhòu, jiāli de shōurù zēngjiā le.",
+        "en": "After earning money from working away, the family's income increased."
+      }
+    ],
+    "lesson": "Slides_20261230",
+    "source": "chat"
   }
 ]
